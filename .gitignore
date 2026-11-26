@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Evaluation results
+evaluation_results.json
+
+# Pytest and cache
+.pytest_cache/
